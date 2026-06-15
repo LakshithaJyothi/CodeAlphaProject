@@ -1,0 +1,206 @@
+Rank,Country,GGold,SSilver,BBronze,TotalTotal
+1,USUnited States,40,44,42,126
+2,CHNChina,40,27,24,91
+3,JPNJapan,20,12,13,45
+4,AUSAustralia,18,19,16,53
+5,FRAFrance,16,26,22,64
+6,NEDNetherlands,15,7,12,34
+7,GBGreat Britain,14,22,29,65
+8,KORSouth Korea,13,9,10,32
+9,ITAItaly,12,13,15,40
+10,GERGermany,12,13,8,33
+11,NZNew Zealand,10,7,3,20
+12,CANCanada,9,7,11,27
+13,UZBUzbekistan,8,2,3,13
+14,HUNHungary,6,7,6,19
+15,SPASpain,5,4,9,18
+16,SWESweden,4,4,3,11
+17,KENKenya,4,2,5,11
+18,NORNorway,4,1,3,8
+19,IREIreland,4,0,3,7
+20,BRZBrazil,3,7,10,20
+21,IRNIran,3,6,3,12
+22,UKRUkraine,3,5,4,12
+23,ROMRomania,3,4,2,9
+24,GEOGeorgia,3,3,1,7
+25,BELBelgium,3,1,6,10
+26,BULBulgaria,3,1,3,7
+27,SERSerbia,3,1,1,5
+28,CZECzech Republic,3,0,2,5
+29,DENDenmark,2,2,5,9
+30,AZEAzerbaijan,2,2,3,7
+30,CROCroatia,2,2,3,7
+32,CUBCuba,2,1,6,9
+33,BHRBahrain,2,1,1,4
+34,SLOSlovenia,2,1,0,3
+35,TPEChinese Taipei,2,0,5,7
+36,AUTAustria,2,0,3,5
+37,HKHong Kong,2,0,2,4
+37,PHIPhilippines,2,0,2,4
+39,ALGAlgeria,2,0,1,3
+39,IDNIndonesia,2,0,1,3
+41,ISRIsrael,1,5,1,7
+42,POLPoland,1,4,5,10
+43,KAZKazakhstan,1,3,3,7
+44,JAMJamaica,1,3,2,6
+44,SASouth Africa,1,3,2,6
+44,THAThailand,1,3,2,6
+47,ETHEthiopia,1,3,0,4
+48,SWISwitzerland,1,2,5,8
+49,ECUEcuador,1,2,2,5
+50,PORPortugal,1,2,1,4
+51,GREGreece,1,1,6,8
+52,ARGArgentina,1,1,1,3
+52,EGYEgypt,1,1,1,3
+52,TUNTunisia,1,1,1,3
+55,BOTBotswana,1,1,0,2
+55,CHIChile,1,1,0,2
+55,LCASt Lucia,1,1,0,2
+55,UGAUganda,1,1,0,2
+59,DOMDominican Republic,1,0,2,3
+60,GUAGuatemala,1,0,1,2
+60,MORMorocco,1,0,1,2
+62,DMADominica,1,0,0,1
+62,PKNPakistan,1,0,0,1
+64,TURTurkey,0,3,5,8
+65,MEXMexico,0,3,2,5
+66,ARMArmenia,0,3,1,4
+66,COLColombia,0,3,1,4
+68,PRKNorth Korea,0,2,4,6
+68,KGZKyrgyzstan,0,2,4,6
+70,LTULithuania,0,2,2,4
+71,INDIndia,0,1,5,6
+72,MDAMoldova,0,1,3,4
+73,KOSKosovo,0,1,1,2
+74,CYPCyprus,0,1,0,1
+74,FIJFiji,0,1,0,1
+74,JORJordan,0,1,0,1
+74,MGLMongolia,0,1,0,1
+74,PANPanama,0,1,0,1
+79,TJKTajikistan,0,0,3,3
+80,ALBAlbania,0,0,2,2
+80,GRNGrenada,0,0,2,2
+80,MASMalaysia,0,0,2,2
+80,PURPuerto Rico,0,0,2,2
+84,CPVCape Verde,0,0,1,1
+84,CIVIvory Coast,0,0,1,1
+84,EORRefugee Olympic Team,0,0,1,1
+84,PERPeru,0,0,1,1
+84,QATQatar,0,0,1,1
+84,SINSingapore,0,0,1,1
+84,SVKSlovakia,0,0,1,1
+84,ZAMZambia,0,0,1,1
+92,AFGAfghanistan,0,0,0,0
+92,ASAAmerican Samoa,0,0,0,0
+92,ANDAndorra,0,0,0,0
+92,ANGAngola,0,0,0,0
+92,ANTAntigua and Barbuda,0,0,0,0
+92,ARUAruba,0,0,0,0
+92,BAHBahamas,0,0,0,0
+92,BANBangladesh,0,0,0,0
+92,BRBBarbados,0,0,0,0
+92,BLZBelize,0,0,0,0
+92,BENBenin,0,0,0,0
+92,BERBermuda,0,0,0,0
+92,BHUBhutan,0,0,0,0
+92,BOLBolivia,0,0,0,0
+92,BIHBosnia-Herzegovina,0,0,0,0
+92,BRUBrunei,0,0,0,0
+92,BFABurkina Faso,0,0,0,0
+92,BDIBurundi,0,0,0,0
+92,CAMCambodia,0,0,0,0
+92,CMRCameroon,0,0,0,0
+92,CAYCayman Islands,0,0,0,0
+92,CTACentral African Republic,0,0,0,0
+92,CHAChad,0,0,0,0
+92,COMComoros,0,0,0,0
+92,CGOCongo,0,0,0,0
+92,CKICook Islands,0,0,0,0
+92,CRCCosta Rica,0,0,0,0
+92,DJIDjibouti,0,0,0,0
+92,CODDR Congo,0,0,0,0
+92,ELSEl Salvador,0,0,0,0
+92,EQGEquatorial Guinea,0,0,0,0
+92,ERIEritrea,0,0,0,0
+92,ESTEstonia,0,0,0,0
+92,SWZEswatini,0,0,0,0
+92,FINFinland,0,0,0,0
+92,GABGabon,0,0,0,0
+92,GAMGambia,0,0,0,0
+92,GHAGhana,0,0,0,0
+92,GUMGuam,0,0,0,0
+92,GUIGuinea,0,0,0,0
+92,GNBGuinea-Bissau,0,0,0,0
+92,GUYGuyana,0,0,0,0
+92,HAIHaiti,0,0,0,0
+92,HONHonduras,0,0,0,0
+92,ICEIceland,0,0,0,0
+92,IRQIraq,0,0,0,0
+92,KIRKiribati,0,0,0,0
+92,KUWKuwait,0,0,0,0
+92,LAOLaos,0,0,0,0
+92,LATLatvia,0,0,0,0
+92,LEBLebanon,0,0,0,0
+92,LESLesotho,0,0,0,0
+92,LBRLiberia,0,0,0,0
+92,LBYLibya,0,0,0,0
+92,LIELiechtenstein,0,0,0,0
+92,LUXLuxembourg,0,0,0,0
+92,MADMadagascar,0,0,0,0
+92,MWIMalawi,0,0,0,0
+92,MDVMaldives,0,0,0,0
+92,MLIMali,0,0,0,0
+92,MLTMalta,0,0,0,0
+92,MARMarshall Islands,0,0,0,0
+92,MTNMauritania,0,0,0,0
+92,MRIMauritius,0,0,0,0
+92,MICMicronesia,0,0,0,0
+92,MONMonaco,0,0,0,0
+92,MNOMontenegro,0,0,0,0
+92,MOZMozambique,0,0,0,0
+92,MYAMyanmar,0,0,0,0
+92,NAMNamibia,0,0,0,0
+92,NAUNauru,0,0,0,0
+92,NEPNepal,0,0,0,0
+92,NCANicaragua,0,0,0,0
+92,NIGNiger,0,0,0,0
+92,NGANigeria,0,0,0,0
+92,MKDNorth Macedonia,0,0,0,0
+92,OMAOman,0,0,0,0
+92,PALPalau,0,0,0,0
+92,PLEPalestine,0,0,0,0
+92,PNGPapua New Guinea,0,0,0,0
+92,PARParaguay,0,0,0,0
+92,RWARwanda,0,0,0,0
+92,SAMSamoa,0,0,0,0
+92,SMRSan Marino,0,0,0,0
+92,STPSao Tome and Principe,0,0,0,0
+92,KSASaudi Arabia,0,0,0,0
+92,SENSenegal,0,0,0,0
+92,SEYSeychelles,0,0,0,0
+92,SLESierra Leone,0,0,0,0
+92,SOLSolomon Islands,0,0,0,0
+92,SOMSomalia,0,0,0,0
+92,SSDSouth Sudan,0,0,0,0
+92,SRISri Lanka,0,0,0,0
+92,SKNSt Kitts and Nevis,0,0,0,0
+92,VIGSt Vincent and the Grenadines,0,0,0,0
+92,SUDSudan,0,0,0,0
+92,SURSuriname,0,0,0,0
+92,SYRSyria,0,0,0,0
+92,TANTanzania,0,0,0,0
+92,TLSEast Timor,0,0,0,0
+92,TOGTogo,0,0,0,0
+92,TGATonga,0,0,0,0
+92,TTOTrinidad and Tobago,0,0,0,0
+92,TKMTurkmenistan,0,0,0,0
+92,TUVTuvalu,0,0,0,0
+92,UAEUnited Arab Emirates,0,0,0,0
+92,URUUruguay,0,0,0,0
+92,VANVanuatu,0,0,0,0
+92,VENVenezuela,0,0,0,0
+92,VIEVietnam,0,0,0,0
+92,BVIBritish Virgin Islands,0,0,0,0
+92,AVIAmerican Virgin Islands,0,0,0,0
+92,YEMYemen,0,0,0,0
+92,ZIMZimbabwe,0,0,0,0
